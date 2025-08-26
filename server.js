@@ -19,6 +19,8 @@ mongoose.connect(process.env.MONGO_URL, {
 .then(() => console.log("MongoDB connected successfully"))
 .catch(err => console.error("MongoDB connection error:", err));
 
+console.log(process.env.MONGO_URL);
+
 // Use student routes
 app.use("/api/student", studentRoutes);
 app.use("/api/groups", groupRoutes);
